@@ -72,9 +72,8 @@ The analysis focuses on identifying:
 - Changes in price variability.
 - Possible unusual movements.
 
-Figure 1: Historical MSFT Closing Prices
+ Historical MSFT Closing Prices
 
-[Insert the historical closing-price plot from the notebook here.]
 
 4.2 Moving Averages
 
@@ -87,9 +86,8 @@ The analysis used:
 
 The moving averages help compare shorter-term price movements with longer-term trends.
 
-Figure 2: MSFT Closing Prices with Moving Averages
+ MSFT Closing Prices with Moving Averages
 
-[Insert the moving-average plot from the notebook here.]
 
 4.3 Rolling Volatility
 
@@ -97,9 +95,9 @@ Rolling standard deviation was used to investigate how the variability of closin
 
 Periods with higher rolling standard deviation indicate greater price variability, while lower values indicate relatively stable price movements.
 
-Figure 3: Rolling Volatility
+ Rolling Volatility
 
-[Insert the rolling-volatility plot from the notebook here.]
+
 
 4.4 Time-Series Decomposition
 
@@ -111,9 +109,9 @@ These components include:
 - Seasonal: Repeating patterns, if present.
 - Residual: Variation not explained by the trend and seasonal components.
 
-Figure 4: Time-Series Decomposition
+ Time-Series Decomposition
 
-[Insert the decomposition plot from the notebook here.]
+
 
 5. Data Preprocessing
 
